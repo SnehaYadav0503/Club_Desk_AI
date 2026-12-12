@@ -1,0 +1,8 @@
+{
+  "name": "Remix ClubDesk - Samarg Samutkarsh Club Management",
+  "description": "Collaborative club management platform for Samarg Samutkarsh Club at IIST Indore featuring an 8D Holographic Timeline Canvas, role workflows, Stakeholder Gateway, and Gemini AI assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
